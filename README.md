@@ -12,6 +12,12 @@ It shows all employees. Every employee who is **active** and has more than
 - [SPEC.md](SPEC.md): the specification, written before the code.
 - [CLAUDE.md](CLAUDE.md): the rules given to the AI coding agent.
 
+## Screenshots
+
+| Welcome | Team list | 5+ years filter | Dark mode |
+|---|---|---|---|
+| <img src="screenshots/1-welcome.png" width="200"> | <img src="screenshots/2-team-list.png" width="200"> | <img src="screenshots/3-green-filter.png" width="200"> | <img src="screenshots/4-dark-mode.png" width="200"> |
+
 ---
 
 ## What you need
